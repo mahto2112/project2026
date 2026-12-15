@@ -1,0 +1,122 @@
+#side {
+    width: 240px;
+    height: 100vh;
+    background-color: #fbfbff;
+    border-right: 1px solid #4ecdca;
+    box-sizing: border-box;
+    padding: 0;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+#topcorner {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0 12px;
+}
+
+#avtar {
+    width: 38px;
+    height: 38px;
+    background-color: #102d70;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#name {
+    margin-left: 8px;
+}
+
+#name h2 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#name h3 {
+    margin: 3px 0 0;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+#side hr {
+    margin: 0;
+    border: none;
+    border-top: 1px solid #4ecdca;
+}
+
+#side > h3 {
+    margin: 20px 12px 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+#over {
+    margin: left 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#over > div {
+    width: 90%;
+    height: 36px;
+    box-sizing: border-box;
+
+    padding-left: 30px;
+
+    display: flex;
+    align-items: center;
+
+    font-size: 12px;
+    border-radius: 12px;
+    margin-bottom: 7px;
+}
+
+
+.active {
+    border: 1px solid #4ecdca;
+    background-color: #f1f3f4;
+}
+
+#side > div:not(#topcorner):not(#over) {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#side > div:not(#topcorner):not(#over) > div {
+    width: 100%;
+    height: 36px;
+    box-sizing: border-box;
+
+    padding-left: 30px;
+
+    display: flex;
+    align-items: center;
+
+    font-size: 12px;
+    border-radius: 12px;
+}
+
+#side > h3:last-of-type {
+    position: absolute;
+    bottom: 85px;
+    left: 12px;
+    margin: 0;
+}
+
+#side > h3:last-of-type + div {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+}
+
+#side > h3:last-of-type + div > div {
+    padding-left: 30px;
+}

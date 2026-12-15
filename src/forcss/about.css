@@ -1,0 +1,163 @@
+#slider {
+    width: 530px;
+    height: 330px;
+
+    position: relative;
+
+    overflow: hidden;
+    
+    display: flex;
+    align-items: center;
+background-color: #fff;
+    border-radius: 30px;
+    border: 1px solid #4ECDC4;
+}
+#sign{
+    background-color: #4ECDC4;
+    height: 34px;
+    border-radius:8px;
+    border: #4ECDC4 1px solid;
+    color: aliceblue;
+    font-weight: bold;
+    margin: 2px;
+}
+
+#login{
+   
+    color: black;
+    width: 200px;
+    height: 34px;
+    border-radius: 8px;
+    border-color: #4ECDC4;
+    border: 1px solid #4ECDC4;
+}
+h1{
+    font-weight: bold;
+}
+
+#about{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    margin-top: 6%;
+    gap:10%;
+   
+  
+
+}
+#para{
+  font-size: 15px;
+}
+
+/* Slides ka container */
+
+.slides {
+    display: flex;
+
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    border: 1px solid #4ECDC4;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* Har slide */
+
+.slider1 {
+    min-width: 100%;
+    height: 100%;
+    border: 1px solid #4ECDC4;
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* Left button */
+
+.prev {
+    position: absolute;
+
+    left: 10px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 2;
+
+    width: 38px;
+    height: 38px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #4ECDC4;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+
+/* Right button */
+
+.next {
+    position: absolute;
+
+    right: 10px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 2;
+
+    width: 38px;
+    height: 38px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #4ECDC4;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+
+/* Dots */
+
+.dots {
+    position: absolute;
+
+    bottom: 10px;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+
+    gap: 8px;
+}
+
+
+.dot {
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    background-color: #eeeeee;
+}
+
+
+.dot.active {
+    background-color: #4ECDC4;
+}

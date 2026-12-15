@@ -1,0 +1,37 @@
+#theme1{
+    justify-content: center;
+    text-align: center;
+    margin-top: 7%;
+}
+#theme{
+    
+    justify-content: center;
+    gap: 10px;
+}
+#themel{
+    margin-top: -20px;
+}
+.both{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+   
+}
+.mod{
+    border:1px solid  #4ECDC4;
+     margin-left: 16px;
+    border-radius: 16px;
+    width: 350px;
+    height: 160px;
+  
+    background-color:#FBFBFF;
+    padding-top: 20px;
+   margin-top: 20px;
+   margin-bottom: 20px;
+}
+.para{
+    text-align: center;
+    justify-content: center;
+    font-weight: small;
+}
